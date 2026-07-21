@@ -18,15 +18,14 @@ anonymous resource key), returning all **1,863** inspection records, each with a
 (code, criticality, points, description).
 
 ## Selection criteria
-An inspection is included if **either**:
-- it received a **B letter grade**, OR
-- any violation text contains **"cold hold"**, **"temperature"**, or **"refrigerat\*"**
-  (covers cold-holding and hot-holding temperature violations, refrigeration, and refrigerators).
+An inspection is included if any violation text contains **"cold hold" / "cold-holding"**,
+**"temperature"**, or **"refrigerat\*"** (covers cold-holding and hot-holding temperature
+violations, refrigeration, and refrigerators). The letter grade is reported for each row but
+is not itself a selection criterion.
 
 ## Result
-- **463** qualifying inspections across **269** unique businesses
-- By grade: A = 411, B = 45, C = 5, Closed = 2
-  (A/C/Closed rows appear because they carry a temperature/cold-hold/refrigeration violation)
+- **459** qualifying inspections across **267** unique businesses
+- By grade: A = 411, B = 41, C = 5, Closed = 2
 
 ## Columns
 Business Name · Address · City · State · Zip · Inspection Date · Grade ·
